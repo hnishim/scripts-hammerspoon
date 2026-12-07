@@ -159,9 +159,9 @@ local promptDir = home .. "/Library/Mobile Documents/com~apple~CloudDocs/Dev/pro
 local commandsRoot = home .. "/Library/Mobile Documents/com~apple~CloudDocs/Dev/scripts/commands/"
 local requiredBindings = {
   { modifiers = { "cmd", "alt", "shift" }, key = "b",
-    action = { type = "ai", promptPath = promptDir .. "bio-ai_expert.md", model = "gemini-flash-latest", model_failover = "gemini-flash-lite-latest", mode = "display" } },
+    action = { type = "ai", promptPath = promptDir .. "bio-ai_expert.md", model = "gemini-flash-lite-latest", mode = "display" } },
   { modifiers = { "cmd", "alt", "shift" }, key = "r",
-    action = { type = "ai", promptPath = promptDir .. "review-text_compact.md", model = "gemini-flash-latest", model_failover = "gemini-flash-lite-latest", mode = "replace" } },
+    action = { type = "ai", promptPath = promptDir .. "review-text_compact.md", model = "gemini-flash-lite-latest", mode = "replace" } },
   { modifiers = { "cmd", "alt", "shift" }, key = "f",
     action = { type = "two_panes_finder" } },
   { modifiers = { "cmd", "alt", "shift" }, key = "c",
